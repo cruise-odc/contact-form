@@ -1,0 +1,92 @@
+* {margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dff1e7ff; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.contact-form-container {
+    background-color: white;
+    margin: 100px 300px;
+    padding: 30px;
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555555;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: calc(100% - 20px); 
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-group.query-type {
+    display: inline;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.form-group.query-type .radio-group {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.form-group.query-type label {
+    margin-bottom: 0; 
+    margin-left: 5px;
+}
+
+.form-group.consent {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.form-group.consent input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+button[type="submit"] {
+    background-color: #008080; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+button[type="submit"]:hover {
+    background-color: #006666;
+}
+

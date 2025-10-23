@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="app.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="contact-form-container">
+    <h1>Contact Us</h1>
+    <form>
+        <div class="form-group">
+            <label for="firstName">First Name *</label>
+            <input type="text" id="firstName" name="firstName" required>
+        </div>
+        <div class="form-group">
+            <label for="lastName">Last Name *</label>
+            <input type="text" id="lastName" name="lastName" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group query-type">
+            <label>Query Type *</label>
+            <br>
+            <div class="radio-group">
+                <input type="radio" id="generalEnquiry" required>
+                <label for="generalEnquiry">General Enquiry</label>
+            </div>
+            <div class="radio-group">
+                <input type="radio" id="supportRequest" name="queryType" value="support" required>
+                <label for="supportRequest">Support Request</label>
+            </div>
+        </div>
+        <div class="form-group">
+            <br>
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <div class="form-group consent">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">I consent to being contacted by the team *</label>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
